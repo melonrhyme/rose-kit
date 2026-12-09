@@ -1,5 +1,5 @@
 {
-  "$description": "v2.6.1 semantic aliases, dark (charcoal ladder).",
+  "$description": "v1.0.0 semantic aliases, dark (charcoal ladder).",
   "color": {
     "$type": "color",
     "surface": {
@@ -13,8 +13,8 @@
         "hex": "#1c1c1c"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface"
         }
       }
@@ -30,8 +30,8 @@
         "hex": "#121212"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-soft"
         }
       }
@@ -47,8 +47,8 @@
         "hex": "#161616"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-sunken"
         }
       }
@@ -64,8 +64,8 @@
         "hex": "#2ac864"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-bold"
         }
       }
@@ -81,8 +81,8 @@
         "hex": "#0a0a0a"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-deep"
         }
       }
@@ -98,8 +98,8 @@
         "hex": "#a0265b"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-critical"
         }
       }
@@ -115,8 +115,8 @@
         "hex": "#7a1530"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-critical-deep"
         }
       }
@@ -132,8 +132,8 @@
         "hex": "#353535"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-bg"
         }
       }
@@ -149,8 +149,8 @@
         "hex": "#f5f2ef"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-fg"
         }
       }
@@ -166,8 +166,8 @@
         "hex": "#3f3f3f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-panel"
         }
       }
@@ -183,8 +183,8 @@
         "hex": "#141414"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-rail"
         }
       }
@@ -200,8 +200,8 @@
         "hex": "#1a1a1a"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-canvas"
         }
       }
@@ -217,8 +217,8 @@
         "hex": "#242424"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-card"
         }
       }
@@ -234,8 +234,8 @@
         "hex": "#2e2e2c"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-border"
         }
       }
@@ -251,8 +251,8 @@
         "hex": "#212121"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-soft"
         }
       }
@@ -268,8 +268,8 @@
         "hex": "#1a1a1a"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-sunken"
         }
       }
@@ -285,8 +285,8 @@
         "hex": "#e8e8e4"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text"
         }
       }
@@ -302,8 +302,8 @@
         "hex": "#a6a6a4"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-soft"
         }
       }
@@ -319,8 +319,8 @@
         "hex": "#7c7c7a"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-muted"
         }
       }
@@ -336,8 +336,8 @@
         "hex": "#f2f2f0"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-dark"
         }
       }
@@ -353,8 +353,8 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-bold"
         }
       }
@@ -370,8 +370,8 @@
         "hex": "#6fe89b"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-link"
         }
       }
@@ -387,8 +387,8 @@
         "hex": "#48c57a"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-accent"
         }
       }
@@ -404,8 +404,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-danger"
         }
       }
@@ -421,8 +421,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--on-critical"
         }
       }
@@ -438,8 +438,8 @@
         "hex": "#2ac864"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--accent"
         }
       }
@@ -455,8 +455,8 @@
         "hex": "#5fe38f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--accent-deep"
         }
       }
@@ -472,8 +472,8 @@
         "hex": "#129b41"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-bg"
         }
       }
@@ -489,8 +489,8 @@
         "hex": "#138c3e"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-bg-hover"
         }
       }
@@ -506,8 +506,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-fg"
         }
       }
@@ -523,8 +523,8 @@
         "hex": "#2e2e2c"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border"
         }
       }
@@ -540,8 +540,8 @@
         "hex": "#4a4a48"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border-strong"
         }
       }
@@ -557,8 +557,8 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border-focus"
         }
       }
@@ -574,8 +574,8 @@
         "hex": "#6fe89b"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ok-fg"
         }
       }
@@ -591,8 +591,8 @@
         "hex": "#203224"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ok-bg"
         }
       }
@@ -608,8 +608,8 @@
         "hex": "#f5c219"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-warn-fg"
         }
       }
@@ -625,8 +625,8 @@
         "hex": "#342e1f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-warn-bg"
         }
       }
@@ -642,8 +642,8 @@
         "hex": "#ff8fb0"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-risk-fg"
         }
       }
@@ -659,8 +659,8 @@
         "hex": "#392228"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-risk-bg"
         }
       }
@@ -676,8 +676,8 @@
         "hex": "#7fd4ff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-info-fg"
         }
       }
@@ -693,8 +693,8 @@
         "hex": "#223139"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-info-bg"
         }
       }
@@ -710,8 +710,8 @@
         "hex": "#a8b6af"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-neutral-fg"
         }
       }
@@ -727,8 +727,8 @@
         "hex": "#2f2f2f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-neutral-bg"
         }
       }
@@ -744,8 +744,8 @@
         "hex": "#a6ecbe"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ai-fg"
         }
       }
@@ -761,8 +761,8 @@
         "hex": "#2b6139"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ai-edge"
         }
       }
@@ -779,8 +779,8 @@
         "alpha": 0.6
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-fg-soft"
         }
       }
@@ -797,8 +797,8 @@
         "alpha": 0.12
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-border"
         }
       }
@@ -815,8 +815,8 @@
         "alpha": 0.28
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-border-strong"
         }
       }
@@ -833,8 +833,8 @@
         "alpha": 0.04
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-hover"
         }
       }
@@ -851,8 +851,8 @@
         "alpha": 0.14
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-active"
         }
       }
@@ -869,8 +869,8 @@
         "alpha": 0.42
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--focus-ring-color"
         }
       }
@@ -887,8 +887,8 @@
         "alpha": 0.62
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--scrim"
         }
       }

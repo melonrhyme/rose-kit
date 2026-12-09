@@ -1,5 +1,5 @@
 {
-  "$description": "Nomni Design System v2.6.1 primitives. Components never read these directly.",
+  "$description": "ROSE Design System v1.0.0 primitives. Components never read these directly.",
   "color": {
     "$type": "color",
     "green": {
@@ -14,9 +14,9 @@
       },
       "$description": "Spring. Fills only, never text on light (2.2:1).",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-green"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-green"
         }
       }
     },
@@ -32,9 +32,9 @@
       },
       "$description": "Fern. Primary button fill + standalone accent text (3.6:1, button scale).",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-fern"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-fern"
         }
       }
     },
@@ -50,9 +50,9 @@
       },
       "$description": "Spinach. Links, strokes, status text on mint.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-green-dark"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-green-dark"
         }
       }
     },
@@ -68,9 +68,9 @@
       },
       "$description": "Seaweed. Text and deep surfaces.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-forest"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-forest"
         }
       }
     },
@@ -86,9 +86,9 @@
       },
       "$description": "Porcelain. Cards.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-paper"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-paper"
         }
       }
     },
@@ -104,9 +104,9 @@
       },
       "$description": "App cream. Product background. (Docs table calls #FAF7E9 'cream'; see DECISIONS.md.)",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-cream"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-cream"
         }
       }
     },
@@ -122,9 +122,9 @@
       },
       "$description": "Brand cream.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-bone"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-bone"
         }
       }
     },
@@ -140,9 +140,9 @@
       },
       "$description": "Mint. OK status background.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-mint"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-mint"
         }
       }
     },
@@ -158,9 +158,9 @@
       },
       "$description": "Stone. Disabled fills, rules. Never text.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-stone"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-stone"
         }
       }
     },
@@ -176,9 +176,9 @@
       },
       "$description": "Ink.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-ink"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-ink"
         }
       }
     },
@@ -194,9 +194,9 @@
       },
       "$description": "Charcoal. Persistent nav chrome; does not flip with theme.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-charcoal"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-charcoal"
         }
       }
     },
@@ -212,9 +212,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-sun"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-sun"
         }
       }
     },
@@ -230,9 +230,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-tangerine"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-tangerine"
         }
       }
     },
@@ -248,9 +248,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-rose"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-rose"
         }
       }
     },
@@ -266,9 +266,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-sky"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-sky"
         }
       }
     },
@@ -284,9 +284,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-teal"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-teal"
         }
       }
     },
@@ -302,9 +302,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-blue"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-blue"
         }
       }
     },
@@ -320,9 +320,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-violet"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-violet"
         }
       }
     },
@@ -338,9 +338,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-magenta"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-magenta"
         }
       }
     },
@@ -356,9 +356,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-red"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-red"
         }
       }
     },
@@ -374,9 +374,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-lime"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-lime"
         }
       }
     },
@@ -392,9 +392,9 @@
       },
       "$description": "Suite hue.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
-          "css": "--nomni-gold"
+        "rose": {
+          "source": "rose-ds-1.0.0",
+          "css": "--rose-gold"
         }
       }
     }
@@ -413,10 +413,10 @@
       },
       "$description": "Sloan · Cash & margin. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-controller",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -432,10 +432,10 @@
       },
       "$description": "Cyrus · Procurement. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-procurement",
-          "v261-expression": "color-mix(in oklab, var(--nomni-red) 56%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-red) 56%, var(--rose-forest))"
         }
       }
     },
@@ -451,10 +451,10 @@
       },
       "$description": "Mara · Menu & pricing. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-menu",
-          "v261-expression": "color-mix(in oklab, var(--nomni-gold) 82%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-gold) 82%, var(--rose-forest))"
         }
       }
     },
@@ -470,10 +470,10 @@
       },
       "$description": "Tessa · Floor. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-floor",
-          "v261-expression": "color-mix(in oklab, var(--nomni-blue) 60%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-blue) 60%, var(--rose-forest))"
         }
       }
     },
@@ -489,10 +489,10 @@
       },
       "$description": "Otto · Workforce. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-workforce",
-          "v261-expression": "color-mix(in oklab, var(--nomni-violet) 78%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-violet) 78%, var(--rose-forest))"
         }
       }
     },
@@ -508,10 +508,10 @@
       },
       "$description": "Cassian · Reconciliation. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-closer",
-          "v261-expression": "color-mix(in oklab, var(--nomni-tangerine) 66%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-tangerine) 66%, var(--rose-forest))"
         }
       }
     },
@@ -527,10 +527,10 @@
       },
       "$description": "Phoebe · Promos. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-promotions",
-          "v261-expression": "color-mix(in oklab, var(--nomni-rose) 64%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-rose) 64%, var(--rose-forest))"
         }
       }
     },
@@ -546,10 +546,10 @@
       },
       "$description": "Faye · Forecasting. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-forecaster",
-          "v261-expression": "color-mix(in oklab, var(--nomni-teal) 60%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-teal) 60%, var(--rose-forest))"
         }
       }
     },
@@ -565,10 +565,10 @@
       },
       "$description": "Reza · Reservations. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-reservations",
-          "v261-expression": "color-mix(in oklab, var(--nomni-sky) 56%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-sky) 56%, var(--rose-forest))"
         }
       }
     },
@@ -584,10 +584,10 @@
       },
       "$description": "Pax · Reliability. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-reliability",
-          "v261-expression": "color-mix(in oklab, var(--nomni-sky) 42%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-sky) 42%, var(--rose-forest))"
         }
       }
     },
@@ -603,10 +603,10 @@
       },
       "$description": "Wren · Console & configuration. Hue lives in the avatar, never the glow.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--agent-console",
-          "v261-expression": "color-mix(in oklab, var(--nomni-blue) 36%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-blue) 36%, var(--rose-forest))"
         }
       }
     }
@@ -624,8 +624,8 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-1"
         }
       }
@@ -641,8 +641,8 @@
         "hex": "#3f8afb"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-2"
         }
       }
@@ -658,8 +658,8 @@
         "hex": "#e06e1e"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-3"
         }
       }
@@ -675,8 +675,8 @@
         "hex": "#7f6ad0"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-4"
         }
       }
@@ -692,8 +692,8 @@
         "hex": "#129b8c"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-5"
         }
       }
@@ -709,8 +709,8 @@
         "hex": "#ee4b87"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-6"
         }
       }
@@ -726,8 +726,8 @@
         "hex": "#1e9e4e"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-bar"
         }
       }
@@ -743,8 +743,8 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chart-emph"
         }
       }
@@ -759,8 +759,8 @@
       },
       "$description": "chips, ticks",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-xs"
         }
       }
@@ -772,8 +772,8 @@
       },
       "$description": "inputs, avatars",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-sm"
         }
       }
@@ -785,8 +785,8 @@
       },
       "$description": "buttons, tables, tiles, rows",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-md"
         }
       }
@@ -798,8 +798,8 @@
       },
       "$description": "cards, panels",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-lg"
         }
       }
@@ -811,8 +811,8 @@
       },
       "$description": "drawers, modals",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-xl"
         }
       }
@@ -824,8 +824,8 @@
       },
       "$description": "status verdicts only",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--radius-pill"
         }
       }
@@ -839,8 +839,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-1"
         }
       }
@@ -851,8 +851,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-2"
         }
       }
@@ -863,8 +863,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-3"
         }
       }
@@ -875,8 +875,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-4"
         }
       }
@@ -887,8 +887,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-5"
         }
       }
@@ -899,8 +899,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-6"
         }
       }
@@ -911,8 +911,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-8"
         }
       }
@@ -923,8 +923,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-10"
         }
       }
@@ -935,8 +935,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--space-12"
         }
       }
@@ -950,8 +950,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--measure-narrow"
         }
       }
@@ -962,8 +962,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--measure-prose"
         }
       }
@@ -974,8 +974,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--measure-default"
         }
       }
@@ -986,8 +986,8 @@
         "unit": "px"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--measure-wide"
         }
       }
@@ -1025,8 +1025,8 @@
         }
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shadow-sm"
         }
       }
@@ -1061,8 +1061,8 @@
         }
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shadow-md"
         }
       }
@@ -1097,8 +1097,8 @@
         }
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shadow-lg"
         }
       }
@@ -1112,8 +1112,8 @@
         "unit": "ms"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--dur-1"
         }
       }
@@ -1124,8 +1124,8 @@
         "unit": "ms"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--dur-2"
         }
       }
@@ -1136,8 +1136,8 @@
         "unit": "ms"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--dur-3"
         }
       }
@@ -1148,8 +1148,8 @@
         "unit": "ms"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--dur-4"
         }
       }
@@ -1165,8 +1165,8 @@
         1
       ],
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--ease-standard"
         }
       }
@@ -1179,8 +1179,8 @@
         1
       ],
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--ease-emphasized"
         }
       }
@@ -1193,8 +1193,8 @@
         1
       ],
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--ease-exit"
         }
       }
@@ -1210,8 +1210,8 @@
           "sans-serif"
         ],
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--font-display"
           }
         }
@@ -1223,8 +1223,8 @@
           "sans-serif"
         ],
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--font-body"
           }
         }
@@ -1237,8 +1237,8 @@
         ],
         "$description": "A stat, a pull-quote, a single line. Never body.",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--font-accent"
           }
         }
@@ -1251,8 +1251,8 @@
           "monospace"
         ],
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--font-mono"
           }
         }
@@ -1264,8 +1264,8 @@
         "$value": 300,
         "$description": "Display only",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1"
+          "rose": {
+            "source": "rose-ds-1.0.0"
           }
         }
       },
@@ -1273,8 +1273,8 @@
         "$value": 400,
         "$description": "Body",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1"
+          "rose": {
+            "source": "rose-ds-1.0.0"
           }
         }
       },
@@ -1282,8 +1282,8 @@
         "$value": 500,
         "$description": "UI labels, nav",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1"
+          "rose": {
+            "source": "rose-ds-1.0.0"
           }
         }
       },
@@ -1291,8 +1291,8 @@
         "$value": 600,
         "$description": "Headings, emphasis",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1"
+          "rose": {
+            "source": "rose-ds-1.0.0"
           }
         }
       },
@@ -1300,8 +1300,8 @@
         "$value": 700,
         "$description": "The one thing that leads",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1"
+          "rose": {
+            "source": "rose-ds-1.0.0"
           }
         }
       }
@@ -1314,8 +1314,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h1"
           }
         }
@@ -1326,8 +1326,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h2"
           }
         }
@@ -1338,8 +1338,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h3"
           }
         }
@@ -1350,8 +1350,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h4"
           }
         }
@@ -1362,8 +1362,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h5"
           }
         }
@@ -1374,8 +1374,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-h6"
           }
         }
@@ -1386,8 +1386,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-body"
           }
         }
@@ -1398,8 +1398,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-small"
           }
         }
@@ -1410,8 +1410,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-caption"
           }
         }
@@ -1422,8 +1422,8 @@
           "unit": "px"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-overline"
           }
         }
@@ -1434,8 +1434,8 @@
       "xl": {
         "$value": "clamp(72px, 9vw, 160px)",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-display-xl"
           }
         }
@@ -1443,8 +1443,8 @@
       "l": {
         "$value": "clamp(56px, 7vw, 120px)",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-display-l"
           }
         }
@@ -1452,8 +1452,8 @@
       "m": {
         "$value": "clamp(40px, 5vw, 80px)",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-display-m"
           }
         }
@@ -1461,8 +1461,8 @@
       "s": {
         "$value": "clamp(32px, 3.5vw, 50px)",
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--fs-display-s"
           }
         }
@@ -1473,8 +1473,8 @@
       "tight": {
         "$value": 1.0,
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--lh-tight"
           }
         }
@@ -1482,8 +1482,8 @@
       "snug": {
         "$value": 1.15,
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--lh-snug"
           }
         }
@@ -1491,8 +1491,8 @@
       "normal": {
         "$value": 1.2,
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--lh-normal"
           }
         }
@@ -1500,8 +1500,8 @@
       "prose": {
         "$value": 1.45,
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--lh-prose"
           }
         }
@@ -1515,8 +1515,8 @@
           "unit": "em"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--tracking-display"
           }
         }
@@ -1527,8 +1527,8 @@
           "unit": "em"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--tracking-heading"
           }
         }
@@ -1539,8 +1539,8 @@
           "unit": "em"
         },
         "$extensions": {
-          "ai.nomni": {
-            "source": "nomni-ds-2.6.1",
+          "rose": {
+            "source": "rose-ds-1.0.0",
             "css": "--tracking-body"
           }
         }
@@ -1578,8 +1578,8 @@
       ],
       "$description": "The one sanctioned gradient. 135deg. At most one per screen, for a close/summary moment. Never on chrome, KPIs or money tiles.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--gradient-hero"
         }
       }
@@ -1613,8 +1613,8 @@
       ],
       "$description": "135deg. AI brand panels.",
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--gradient-ai"
         }
       }
