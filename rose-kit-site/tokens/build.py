@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Nomni Kit tokens, realigned to Nomni Design System v2.6.1 (1 Dec 2026).
+"""ROSE Kit tokens, realigned to ROSE Design System v1.0.0 (1 Dec 2026).
 
-Source of truth: Nomni Design System v2.6.1 (share.nomni.ai). Every token here either
-mirrors a v2.6.1 token with the SAME CSS name, or is a Kit addition marked
-$extensions.ai.nomni.status = "kit-proposed" and kept in kit.tokens.json.
+Source of truth: ROSE Design System v1.0.0. Every token here either
+mirrors a v1.0.0 token with the SAME CSS name, or is a Kit addition marked
+$extensions.rose.status = "kit-proposed" and kept in kit.tokens.json.
 
-Values were read from the live v2.6.1 docs on 1 Dec 2026 (computed styles), so
-color-mix() aliases are stored both as the v2.6.1 expression and as the resolved hex.
+Values were read from the live v1.0.0 docs on 1 Dec 2026 (computed styles), so
+color-mix() aliases are stored both as the v1.0.0 expression and as the resolved hex.
 
-Writes W3C DTCG 2025.10 JSON, a resolver, build/nomni-tokens.css and CONTRAST.md.
+Writes W3C DTCG 2025.10 JSON, a resolver, build/rose-tokens.css and CONTRAST.md.
 Run:  python3 build.py
 """
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-EXT = "ai.nomni"
-SRC = "nomni-ds-2.6.1"
+EXT = "rose"
+SRC = "rose-ds-1.0.0"
 
 def hexcol(h, alpha=None):
     h = h.lstrip("#").lower()
@@ -29,7 +29,7 @@ def tok(value, typ=None, desc=None, css=None, expr=None, status=None, source=SRC
     if desc: t["$description"] = desc
     m = {"source": source}
     if css: m["css"] = css
-    if expr: m["v261-expression"] = expr
+    if expr: m["ds-expression"] = expr
     if status: m["status"] = status
     t["$extensions"] = {EXT: m}
     return t
@@ -37,44 +37,44 @@ def tok(value, typ=None, desc=None, css=None, expr=None, status=None, source=SRC
 def px(n): return {"value": n, "unit": "px"}
 def ms(n): return {"value": n, "unit": "ms"}
 
-# ------------------------------------------------------------------ primitives (v2.6.1)
-PRIM = [  # css name, hex, role (v2.6.1 wording)
- ("nomni-green", "#2AC864", "Spring. Fills only, never text on light (2.2:1)."),
- ("nomni-fern", "#129B41", "Fern. Primary button fill + standalone accent text (3.6:1, button scale)."),
- ("nomni-green-dark", "#076715", "Spinach. Links, strokes, status text on mint."),
- ("nomni-forest", "#0E3727", "Seaweed. Text and deep surfaces."),
- ("nomni-paper", "#FFFFFF", "Porcelain. Cards."),
- ("nomni-cream", "#F5F2EF", "App cream. Product background. (Docs table calls #FAF7E9 'cream'; see DECISIONS.md.)"),
- ("nomni-bone", "#FAF7E9", "Brand cream."),
- ("nomni-mint", "#E2FFE6", "Mint. OK status background."),
- ("nomni-stone", "#BCBCBC", "Stone. Disabled fills, rules. Never text."),
- ("nomni-ink", "#111111", "Ink."),
- ("nomni-charcoal", "#353535", "Charcoal. Persistent nav chrome; does not flip with theme."),
- ("nomni-sun", "#F5C219", "Suite hue."), ("nomni-tangerine", "#F17E36", "Suite hue."),
- ("nomni-rose", "#EE4B87", "Suite hue."), ("nomni-sky", "#3FC3FB", "Suite hue."),
- ("nomni-teal", "#17B3A3", "Suite hue."), ("nomni-blue", "#3F8AFB", "Suite hue."),
- ("nomni-violet", "#7F6AD0", "Suite hue."), ("nomni-magenta", "#B05EC0", "Suite hue."),
- ("nomni-red", "#DE3C3F", "Suite hue."), ("nomni-lime", "#A7CC22", "Suite hue."),
- ("nomni-gold", "#C9AC57", "Suite hue."),
+# ------------------------------------------------------------------ primitives (v1.0.0)
+PRIM = [  # css name, hex, role (v1.0.0 wording)
+ ("rose-green", "#2AC864", "Spring. Fills only, never text on light (2.2:1)."),
+ ("rose-fern", "#129B41", "Fern. Primary button fill + standalone accent text (3.6:1, button scale)."),
+ ("rose-green-dark", "#076715", "Spinach. Links, strokes, status text on mint."),
+ ("rose-forest", "#0E3727", "Seaweed. Text and deep surfaces."),
+ ("rose-paper", "#FFFFFF", "Porcelain. Cards."),
+ ("rose-cream", "#F5F2EF", "App cream. Product background. (Docs table calls #FAF7E9 'cream'; see DECISIONS.md.)"),
+ ("rose-bone", "#FAF7E9", "Brand cream."),
+ ("rose-mint", "#E2FFE6", "Mint. OK status background."),
+ ("rose-stone", "#BCBCBC", "Stone. Disabled fills, rules. Never text."),
+ ("rose-ink", "#111111", "Ink."),
+ ("rose-charcoal", "#353535", "Charcoal. Persistent nav chrome; does not flip with theme."),
+ ("rose-sun", "#F5C219", "Suite hue."), ("rose-tangerine", "#F17E36", "Suite hue."),
+ ("rose-rose", "#EE4B87", "Suite hue."), ("rose-sky", "#3FC3FB", "Suite hue."),
+ ("rose-teal", "#17B3A3", "Suite hue."), ("rose-blue", "#3F8AFB", "Suite hue."),
+ ("rose-violet", "#7F6AD0", "Suite hue."), ("rose-magenta", "#B05EC0", "Suite hue."),
+ ("rose-red", "#DE3C3F", "Suite hue."), ("rose-lime", "#A7CC22", "Suite hue."),
+ ("rose-gold", "#C9AC57", "Suite hue."),
 ]
-AGENTS = [  # css, resolved hex, name, role, v2.6.1 expression
- ("agent-controller", "#0E3727", "Sloan", "Cash & margin", "var(--nomni-forest)"),
- ("agent-procurement", "#874536", "Cyrus", "Procurement", "color-mix(in oklab, var(--nomni-red) 56%, var(--nomni-forest))"),
- ("agent-menu", "#A6964F", "Mara", "Menu & pricing", "color-mix(in oklab, var(--nomni-gold) 82%, var(--nomni-forest))"),
- ("agent-floor", "#276AA1", "Tessa", "Floor", "color-mix(in oklab, var(--nomni-blue) 60%, var(--nomni-forest))"),
- ("agent-workforce", "#6660A8", "Otto", "Workforce", "color-mix(in oklab, var(--nomni-violet) 78%, var(--nomni-forest))"),
- ("agent-closer", "#A46836", "Cassian", "Reconciliation", "color-mix(in oklab, var(--nomni-tangerine) 66%, var(--nomni-forest))"),
- ("agent-promotions", "#A04D62", "Phoebe", "Promos", "color-mix(in oklab, var(--nomni-rose) 64%, var(--nomni-forest))"),
- ("agent-forecaster", "#177F6E", "Faye", "Forecasting", "color-mix(in oklab, var(--nomni-teal) 60%, var(--nomni-forest))"),
- ("agent-reservations", "#278297", "Reza", "Reservations", "color-mix(in oklab, var(--nomni-sky) 56%, var(--nomni-forest))"),
- ("agent-reliability", "#206F7A", "Pax", "Reliability", "color-mix(in oklab, var(--nomni-sky) 42%, var(--nomni-forest))"),
- ("agent-console", "#1A566F", "Wren", "Console & configuration", "color-mix(in oklab, var(--nomni-blue) 36%, var(--nomni-forest))"),
+AGENTS = [  # css, resolved hex, name, role, v1.0.0 expression
+ ("agent-controller", "#0E3727", "Sloan", "Cash & margin", "var(--rose-forest)"),
+ ("agent-procurement", "#874536", "Cyrus", "Procurement", "color-mix(in oklab, var(--rose-red) 56%, var(--rose-forest))"),
+ ("agent-menu", "#A6964F", "Mara", "Menu & pricing", "color-mix(in oklab, var(--rose-gold) 82%, var(--rose-forest))"),
+ ("agent-floor", "#276AA1", "Tessa", "Floor", "color-mix(in oklab, var(--rose-blue) 60%, var(--rose-forest))"),
+ ("agent-workforce", "#6660A8", "Otto", "Workforce", "color-mix(in oklab, var(--rose-violet) 78%, var(--rose-forest))"),
+ ("agent-closer", "#A46836", "Cassian", "Reconciliation", "color-mix(in oklab, var(--rose-tangerine) 66%, var(--rose-forest))"),
+ ("agent-promotions", "#A04D62", "Phoebe", "Promos", "color-mix(in oklab, var(--rose-rose) 64%, var(--rose-forest))"),
+ ("agent-forecaster", "#177F6E", "Faye", "Forecasting", "color-mix(in oklab, var(--rose-teal) 60%, var(--rose-forest))"),
+ ("agent-reservations", "#278297", "Reza", "Reservations", "color-mix(in oklab, var(--rose-sky) 56%, var(--rose-forest))"),
+ ("agent-reliability", "#206F7A", "Pax", "Reliability", "color-mix(in oklab, var(--rose-sky) 42%, var(--rose-forest))"),
+ ("agent-console", "#1A566F", "Wren", "Console & configuration", "color-mix(in oklab, var(--rose-blue) 36%, var(--rose-forest))"),
 ]
 CHART = [("chart-1","#0E3727"),("chart-2","#3F8AFB"),("chart-3","#E06E1E"),("chart-4","#7F6AD0"),
          ("chart-5","#129B8C"),("chart-6","#EE4B87"),("chart-bar","#1E9E4E"),("chart-emph","#076715")]
 
 prim = {"color": {"$type": "color"}, "agent": {"$type": "color"}, "chart": {"$type": "color"}}
-for css, h, d in PRIM: prim["color"][css.replace("nomni-", "")] = tok(hexcol(h), desc=d, css="--" + css)
+for css, h, d in PRIM: prim["color"][css.replace("rose-", "")] = tok(hexcol(h), desc=d, css="--" + css)
 for css, h, n, r, e in AGENTS:
     prim["agent"][css.replace("agent-", "")] = tok(hexcol(h), desc=f"{n} · {r}. Hue lives in the avatar, never the glow.", css="--" + css, expr=e)
 for css, h in CHART: prim["chart"][css.replace("chart-", "")] = tok(hexcol(h), css="--" + css)
@@ -116,51 +116,51 @@ prim["gradient"] = {"$type": "gradient",
               desc="The one sanctioned gradient. 135deg. At most one per screen, for a close/summary moment. Never on chrome, KPIs or money tiles."),
   "ai": tok([{"color": hexcol("#1E9E4E"), "position": 0}, {"color": hexcol("#0E3727"), "position": 1}], css="--gradient-ai", desc="135deg. AI brand panels.")}
 
-# ------------------------------------------------------------------ semantic modes (v2.6.1)
-# (css name, light value, dark value, light v2.6.1 expression)
+# ------------------------------------------------------------------ semantic modes (v1.0.0)
+# (css name, light value, dark value, light v1.0.0 expression)
 SEM = [
- ("surface", "#FFFFFF", "#1C1C1C", "var(--nomni-paper)"),
- ("surface-soft", "#F5F2EF", "#121212", "var(--nomni-cream)"),
- ("surface-sunken", "#F4F6F5", "#161616", "color-mix(in oklab, var(--nomni-forest) 4%, white)"),
+ ("surface", "#FFFFFF", "#1C1C1C", "var(--rose-paper)"),
+ ("surface-soft", "#F5F2EF", "#121212", "var(--rose-cream)"),
+ ("surface-sunken", "#F4F6F5", "#161616", "color-mix(in oklab, var(--rose-forest) 4%, white)"),
  ("surface-bold", "#2AC864", "#2AC864", "var(--spring)"),
- ("surface-deep", "#0E3727", "#0A0A0A", "var(--nomni-forest)"),
+ ("surface-deep", "#0E3727", "#0A0A0A", "var(--rose-forest)"),
  ("surface-critical", "#A0265B", "#A0265B", None), ("surface-critical-deep", "#7A1530", "#7A1530", None),
- ("chrome-bg", "#353535", "#353535", "var(--nomni-charcoal)"),
- ("chrome-fg", "#F5F2EF", "#F5F2EF", "var(--nomni-cream)"),
- ("chrome-panel", "#3F3F3F", "#3F3F3F", "color-mix(in oklab, var(--nomni-cream) 6%, var(--chrome-bg))"),
- ("shell-rail", "#ECECEC", "#141414", "color-mix(in oklab, var(--nomni-ink) 7%, white)"),
- ("shell-canvas", "#F4F6F5", "#1A1A1A", "color-mix(in oklab, var(--nomni-forest) 4%, var(--nomni-paper))"),
- ("shell-card", "#FFFFFF", "#242424", "var(--nomni-paper)"),
- ("shell-border", "#E1E1E1", "#2E2E2C", "color-mix(in oklab, var(--nomni-ink) 11%, white)"),
- ("shell-soft", "#F1F1F1", "#212121", "color-mix(in oklab, var(--nomni-ink) 5%, white)"),
- ("shell-sunken", "#E6E6E6", "#1A1A1A", "color-mix(in oklab, var(--nomni-ink) 9%, white)"),
- ("text", "#0E3727", "#E8E8E4", "var(--nomni-forest)"),
- ("text-soft", "#536E61", "#A6A6A4", "color-mix(in oklab, var(--nomni-forest) 70%, white)"),
- ("text-muted", "#7D9187", "#7C7C7A", "color-mix(in oklab, var(--nomni-forest) 52%, white)"),
- ("text-on-dark", "#FFFFFF", "#F2F2F0", "var(--nomni-paper)"),
- ("text-on-bold", "#0E3727", "#0E3727", "var(--nomni-forest)"),
- ("text-link", "#076715", "#6FE89B", "var(--nomni-green-dark)"),
- ("text-accent", "#129B41", "#48C57A", "var(--nomni-fern)"),
+ ("chrome-bg", "#353535", "#353535", "var(--rose-charcoal)"),
+ ("chrome-fg", "#F5F2EF", "#F5F2EF", "var(--rose-cream)"),
+ ("chrome-panel", "#3F3F3F", "#3F3F3F", "color-mix(in oklab, var(--rose-cream) 6%, var(--chrome-bg))"),
+ ("shell-rail", "#ECECEC", "#141414", "color-mix(in oklab, var(--rose-ink) 7%, white)"),
+ ("shell-canvas", "#F4F6F5", "#1A1A1A", "color-mix(in oklab, var(--rose-forest) 4%, var(--rose-paper))"),
+ ("shell-card", "#FFFFFF", "#242424", "var(--rose-paper)"),
+ ("shell-border", "#E1E1E1", "#2E2E2C", "color-mix(in oklab, var(--rose-ink) 11%, white)"),
+ ("shell-soft", "#F1F1F1", "#212121", "color-mix(in oklab, var(--rose-ink) 5%, white)"),
+ ("shell-sunken", "#E6E6E6", "#1A1A1A", "color-mix(in oklab, var(--rose-ink) 9%, white)"),
+ ("text", "#0E3727", "#E8E8E4", "var(--rose-forest)"),
+ ("text-soft", "#536E61", "#A6A6A4", "color-mix(in oklab, var(--rose-forest) 70%, white)"),
+ ("text-muted", "#7D9187", "#7C7C7A", "color-mix(in oklab, var(--rose-forest) 52%, white)"),
+ ("text-on-dark", "#FFFFFF", "#F2F2F0", "var(--rose-paper)"),
+ ("text-on-bold", "#0E3727", "#0E3727", "var(--rose-forest)"),
+ ("text-link", "#076715", "#6FE89B", "var(--rose-green-dark)"),
+ ("text-accent", "#129B41", "#48C57A", "var(--rose-fern)"),
  ("text-on-danger", "#FFFFFF", "#FFFFFF", None), ("on-critical", "#FFFFFF", "#FFFFFF", None),
  ("accent", "#2AC864", "#2AC864", "var(--spring)"),
- ("accent-deep", "#076715", "#5FE38F", "var(--nomni-green-dark)"),
- ("btn-primary-bg", "#129B41", "#129B41", "var(--nomni-fern)"),
- ("btn-primary-bg-hover", "#138C3E", "#138C3E", "color-mix(in oklab, var(--nomni-fern) 86%, var(--nomni-forest))"),
+ ("accent-deep", "#076715", "#5FE38F", "var(--rose-green-dark)"),
+ ("btn-primary-bg", "#129B41", "#129B41", "var(--rose-fern)"),
+ ("btn-primary-bg-hover", "#138C3E", "#138C3E", "color-mix(in oklab, var(--rose-fern) 86%, var(--rose-forest))"),
  ("btn-primary-fg", "#FFFFFF", "#FFFFFF", None),
- ("border", "#DAE0DD", "#2E2E2C", "color-mix(in oklab, var(--nomni-forest) 14%, white)"),
- ("border-strong", "#0E3727", "#4A4A48", "var(--nomni-forest)"),
- ("border-focus", "#076715", "#076715", "var(--nomni-green-dark)"),
- ("status-ok-fg", "#076715", "#6FE89B", "var(--nomni-green-dark)"),
- ("status-ok-bg", "#E2FFE6", "#203224", "var(--nomni-mint)"),
+ ("border", "#DAE0DD", "#2E2E2C", "color-mix(in oklab, var(--rose-forest) 14%, white)"),
+ ("border-strong", "#0E3727", "#4A4A48", "var(--rose-forest)"),
+ ("border-focus", "#076715", "#076715", "var(--rose-green-dark)"),
+ ("status-ok-fg", "#076715", "#6FE89B", "var(--rose-green-dark)"),
+ ("status-ok-bg", "#E2FFE6", "#203224", "var(--rose-mint)"),
  ("status-warn-fg", "#8A5A12", "#F5C219", None),
- ("status-warn-bg", "#FDF1D4", "#342E1F", "color-mix(in oklab, var(--nomni-sun) 24%, white)"),
+ ("status-warn-bg", "#FDF1D4", "#342E1F", "color-mix(in oklab, var(--rose-sun) 24%, white)"),
  ("status-risk-fg", "#B0264E", "#FF8FB0", None),
- ("status-risk-bg", "#FFE8ED", "#392228", "color-mix(in oklab, var(--nomni-rose) 14%, white)"),
+ ("status-risk-bg", "#FFE8ED", "#392228", "color-mix(in oklab, var(--rose-rose) 14%, white)"),
  ("status-info-fg", "#1C6A8F", "#7FD4FF", None),
- ("status-info-bg", "#E5F6FF", "#223139", "color-mix(in oklab, var(--nomni-sky) 16%, white)"),
- ("status-neutral-fg", "#657D71", "#A8B6AF", "color-mix(in oklab, var(--nomni-forest) 62%, white)"),
- ("status-neutral-bg", "#E7EBE9", "#2F2F2F", "color-mix(in oklab, var(--nomni-forest) 9%, white)"),
- ("status-ai-fg", "#0E3727", "#A6ECBE", "var(--nomni-forest)"),
+ ("status-info-bg", "#E5F6FF", "#223139", "color-mix(in oklab, var(--rose-sky) 16%, white)"),
+ ("status-neutral-fg", "#657D71", "#A8B6AF", "color-mix(in oklab, var(--rose-forest) 62%, white)"),
+ ("status-neutral-bg", "#E7EBE9", "#2F2F2F", "color-mix(in oklab, var(--rose-forest) 9%, white)"),
+ ("status-ai-fg", "#0E3727", "#A6ECBE", "var(--rose-forest)"),
  ("status-ai-edge", "#A2E4B0", "#2B6139", "color-mix(in oklab, var(--spring) 52%, white)"),
 ]
 ALPHA = [  # css, base hex, light alpha, dark (base, alpha)
@@ -186,9 +186,9 @@ def density(name):
     c, r, p = DENS[name]
     return {"$type": "dimension", "control-h": tok(px(c), css="--control-h"), "row-h": tok(px(r), css="--row-h"),
             "pad-control-y": tok(px(p), css="--pad-control-y"),
-            "$description": "v2.6.1: comfortable is the default; POS and dense manager tables opt into compact."}
+            "$description": "v1.0.0: comfortable is the default; POS and dense manager tables opt into compact."}
 
-PLATFORM = {"$description": "v2.6.1 Platforms & devices matrix: minimum target and base text per surface.",
+PLATFORM = {"$description": "v1.0.0 Platforms & devices matrix: minimum target and base text per surface.",
  "target": {"$type": "dimension",
    "pointer": tok(px(24), css="--target-pointer", desc="Manager web, pointer + keyboard"),
    "touch-guest": tok(px(44), css="--target-touch-guest", desc="Web mobile (QR ordering)"),
@@ -199,9 +199,9 @@ PLATFORM = {"$description": "v2.6.1 Platforms & devices matrix: minimum target a
    "handheld": tok(px(15), css="--base-handheld"), "manager": tok(px(14), css="--base-manager"),
    "kiosk": tok(px(20), css="--base-kiosk", desc="minimum"), "kds": tok(px(22), css="--base-kds", desc="minimum, glance-only")}}
 
-# ------------------------------------------------------------------ Kit layer (proposed, not in v2.6.1)
+# ------------------------------------------------------------------ Kit layer (proposed, not in v1.0.0)
 KP = "kit-proposed"
-KIT = {"$description": "Kit additions on top of v2.6.1. Each is a suggestion back to the design system team until adopted.",
+KIT = {"$description": "Kit additions on top of v1.0.0. Each is a suggestion back to the design system team until adopted.",
  "venue": {"$description": "Merchant theming for guest screens. Venue supplies colour, typeface and three style settings; Kit derives the rest and enforces 4.5:1.",
    "color": tok(hexcol("#2D4BD8"), "color", "Venue brand colour (example: Tilly's).", "--venue-color", status=KP, source="kit"),
    "label": tok(hexcol("#FFFFFF"), "color", "Derived: white or ink, whichever clears 4.5:1 on --venue-color; else the colour is darkened until it does.", "--venue-label", status=KP, source="kit"),
@@ -210,7 +210,7 @@ KIT = {"$description": "Kit additions on top of v2.6.1. Each is a suggestion bac
      "sharp": tok(px(2), css="--venue-radius-sharp", status=KP, source="kit"),
      "soft": tok(px(8), css="--venue-radius-soft", status=KP, source="kit"),
      "round": tok(px(24), css="--venue-radius-round", status=KP, source="kit")}},
- "gradient": {"$type": "gradient", "$description": "Conflicts with v2.6.1 'no gradients on chrome'. Proposed for discussion; never behind numbers, keys or tables.",
+ "gradient": {"$type": "gradient", "$description": "Conflicts with v1.0.0 'no gradients on chrome'. Proposed for discussion; never behind numbers, keys or tables.",
    "mint": tok([{"color": hexcol("#CFF5DF"), "position": 0}, {"color": hexcol("#E1ECFA"), "position": 1}],
                desc="Soft mint wash for calm moments: greetings, agent work, empty states.", css="--kit-gradient-mint", status=KP, source="kit"),
    "deep": tok([{"color": hexcol("#0E3727"), "position": 0}, {"color": hexcol("#071F17"), "position": 1}],
@@ -226,15 +226,15 @@ def w(path, obj):
     p = os.path.join(HERE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(obj, open(p, "w"), indent=2, ensure_ascii=False); open(p, "a").write("\n")
 
-w("primitives.tokens.json", {"$description": "Nomni Design System v2.6.1 primitives. Components never read these directly.", **prim})
-w("modes/light.tokens.json", {"$description": "v2.6.1 semantic aliases, light.", **mode(False)})
-w("modes/dark.tokens.json", {"$description": "v2.6.1 semantic aliases, dark (charcoal ladder).", **mode(True)})
+w("primitives.tokens.json", {"$description": "ROSE Design System v1.0.0 primitives. Components never read these directly.", **prim})
+w("modes/light.tokens.json", {"$description": "v1.0.0 semantic aliases, light.", **mode(False)})
+w("modes/dark.tokens.json", {"$description": "v1.0.0 semantic aliases, dark (charcoal ladder).", **mode(True)})
 w("density/comfortable.tokens.json", density("comfortable"))
 w("density/compact.tokens.json", density("compact"))
 w("platform.tokens.json", PLATFORM)
 w("kit.tokens.json", KIT)
-w("nomni.resolver.json", {
-  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json", "name": "Nomni (Design System v2.6.1 + Kit)", "version": "2.6.1-kit.1",
+w("rose.resolver.json", {
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json", "name": "ROSE (Design System v1.0.0 + Kit)", "version": "1.0.0",
   "sets": {"base": {"sources": [{"$ref": "primitives.tokens.json"}, {"$ref": "platform.tokens.json"}, {"$ref": "kit.tokens.json"}]}},
   "modifiers": {
     "theme": {"default": "light", "contexts": {"light": [{"$ref": "modes/light.tokens.json"}], "dark": [{"$ref": "modes/dark.tokens.json"}]}},
@@ -270,12 +270,12 @@ def block(sel, objs):
     lines = [f"  {k}: {val};" for o in objs for k, val in walk(o)]
     return sel + " {\n" + "\n".join(lines) + "\n}\n"
 
-css = "/* Nomni tokens: Design System v2.6.1 + Kit (proposed). Generated by build.py. Do not edit. */\n"
+css = "/* ROSE tokens: Design System v1.0.0 + Kit (proposed). Generated by build.py. Do not edit. */\n"
 css += block(":root", [prim, PLATFORM, KIT, mode(False), density("comfortable")])
 css += "\n" + block('[data-theme="dark"]', [mode(True)])
 css += "\n" + block('[data-density="compact"]', [density("compact")])
 os.makedirs(os.path.join(HERE, "build"), exist_ok=True)
-open(os.path.join(HERE, "build/nomni-tokens.css"), "w").write(css)
+open(os.path.join(HERE, "build/rose-tokens.css"), "w").write(css)
 
 # ------------------------------------------------------------------ CONTRAST.md
 def L(h):
@@ -289,7 +289,7 @@ PAIRS = [("text", "surface"), ("text", "surface-soft"), ("text-soft", "surface")
          ("text-on-bold", "surface-bold"), ("text-on-dark", "surface-deep"), ("status-ok-fg", "status-ok-bg"),
          ("status-warn-fg", "status-warn-bg"), ("status-risk-fg", "status-risk-bg"), ("status-info-fg", "status-info-bg"),
          ("status-neutral-fg", "status-neutral-bg"), ("chrome-fg", "chrome-bg")]
-md = ["# Contrast: Nomni Design System v2.6.1 tokens", "", "Generated by build.py. AA = 4.5:1 for body text, 3:1 for large (24px, or 18.66px bold).", ""]
+md = ["# Contrast: ROSE Design System v1.0.0 tokens", "", "Generated by build.py. AA = 4.5:1 for body text, 3:1 for large (24px, or 18.66px bold).", ""]
 for m in ("light", "dark"):
     md += [f"## {m.title()}", "", "| Foreground | Background | Ratio | Result |", "|---|---|---|---|"]
     for f, b in PAIRS:

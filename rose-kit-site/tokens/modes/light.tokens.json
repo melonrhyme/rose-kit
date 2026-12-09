@@ -1,5 +1,5 @@
 {
-  "$description": "v2.6.1 semantic aliases, light.",
+  "$description": "v1.0.0 semantic aliases, light.",
   "color": {
     "$type": "color",
     "surface": {
@@ -13,10 +13,10 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface",
-          "v261-expression": "var(--nomni-paper)"
+          "ds-expression": "var(--rose-paper)"
         }
       }
     },
@@ -31,10 +31,10 @@
         "hex": "#f5f2ef"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-soft",
-          "v261-expression": "var(--nomni-cream)"
+          "ds-expression": "var(--rose-cream)"
         }
       }
     },
@@ -49,10 +49,10 @@
         "hex": "#f4f6f5"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-sunken",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 4%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 4%, white)"
         }
       }
     },
@@ -67,10 +67,10 @@
         "hex": "#2ac864"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-bold",
-          "v261-expression": "var(--spring)"
+          "ds-expression": "var(--spring)"
         }
       }
     },
@@ -85,10 +85,10 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-deep",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -103,8 +103,8 @@
         "hex": "#a0265b"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-critical"
         }
       }
@@ -120,8 +120,8 @@
         "hex": "#7a1530"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--surface-critical-deep"
         }
       }
@@ -137,10 +137,10 @@
         "hex": "#353535"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-bg",
-          "v261-expression": "var(--nomni-charcoal)"
+          "ds-expression": "var(--rose-charcoal)"
         }
       }
     },
@@ -155,10 +155,10 @@
         "hex": "#f5f2ef"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-fg",
-          "v261-expression": "var(--nomni-cream)"
+          "ds-expression": "var(--rose-cream)"
         }
       }
     },
@@ -173,10 +173,10 @@
         "hex": "#3f3f3f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-panel",
-          "v261-expression": "color-mix(in oklab, var(--nomni-cream) 6%, var(--chrome-bg))"
+          "ds-expression": "color-mix(in oklab, var(--rose-cream) 6%, var(--chrome-bg))"
         }
       }
     },
@@ -191,10 +191,10 @@
         "hex": "#ececec"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-rail",
-          "v261-expression": "color-mix(in oklab, var(--nomni-ink) 7%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-ink) 7%, white)"
         }
       }
     },
@@ -209,10 +209,10 @@
         "hex": "#f4f6f5"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-canvas",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 4%, var(--nomni-paper))"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 4%, var(--rose-paper))"
         }
       }
     },
@@ -227,10 +227,10 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-card",
-          "v261-expression": "var(--nomni-paper)"
+          "ds-expression": "var(--rose-paper)"
         }
       }
     },
@@ -245,10 +245,10 @@
         "hex": "#e1e1e1"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-border",
-          "v261-expression": "color-mix(in oklab, var(--nomni-ink) 11%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-ink) 11%, white)"
         }
       }
     },
@@ -263,10 +263,10 @@
         "hex": "#f1f1f1"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-soft",
-          "v261-expression": "color-mix(in oklab, var(--nomni-ink) 5%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-ink) 5%, white)"
         }
       }
     },
@@ -281,10 +281,10 @@
         "hex": "#e6e6e6"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--shell-sunken",
-          "v261-expression": "color-mix(in oklab, var(--nomni-ink) 9%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-ink) 9%, white)"
         }
       }
     },
@@ -299,10 +299,10 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -317,10 +317,10 @@
         "hex": "#536e61"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-soft",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 70%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 70%, white)"
         }
       }
     },
@@ -335,10 +335,10 @@
         "hex": "#7d9187"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-muted",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 52%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 52%, white)"
         }
       }
     },
@@ -353,10 +353,10 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-dark",
-          "v261-expression": "var(--nomni-paper)"
+          "ds-expression": "var(--rose-paper)"
         }
       }
     },
@@ -371,10 +371,10 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-bold",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -389,10 +389,10 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-link",
-          "v261-expression": "var(--nomni-green-dark)"
+          "ds-expression": "var(--rose-green-dark)"
         }
       }
     },
@@ -407,10 +407,10 @@
         "hex": "#129b41"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-accent",
-          "v261-expression": "var(--nomni-fern)"
+          "ds-expression": "var(--rose-fern)"
         }
       }
     },
@@ -425,8 +425,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--text-on-danger"
         }
       }
@@ -442,8 +442,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--on-critical"
         }
       }
@@ -459,10 +459,10 @@
         "hex": "#2ac864"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--accent",
-          "v261-expression": "var(--spring)"
+          "ds-expression": "var(--spring)"
         }
       }
     },
@@ -477,10 +477,10 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--accent-deep",
-          "v261-expression": "var(--nomni-green-dark)"
+          "ds-expression": "var(--rose-green-dark)"
         }
       }
     },
@@ -495,10 +495,10 @@
         "hex": "#129b41"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-bg",
-          "v261-expression": "var(--nomni-fern)"
+          "ds-expression": "var(--rose-fern)"
         }
       }
     },
@@ -513,10 +513,10 @@
         "hex": "#138c3e"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-bg-hover",
-          "v261-expression": "color-mix(in oklab, var(--nomni-fern) 86%, var(--nomni-forest))"
+          "ds-expression": "color-mix(in oklab, var(--rose-fern) 86%, var(--rose-forest))"
         }
       }
     },
@@ -531,8 +531,8 @@
         "hex": "#ffffff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--btn-primary-fg"
         }
       }
@@ -548,10 +548,10 @@
         "hex": "#dae0dd"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 14%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 14%, white)"
         }
       }
     },
@@ -566,10 +566,10 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border-strong",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -584,10 +584,10 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--border-focus",
-          "v261-expression": "var(--nomni-green-dark)"
+          "ds-expression": "var(--rose-green-dark)"
         }
       }
     },
@@ -602,10 +602,10 @@
         "hex": "#076715"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ok-fg",
-          "v261-expression": "var(--nomni-green-dark)"
+          "ds-expression": "var(--rose-green-dark)"
         }
       }
     },
@@ -620,10 +620,10 @@
         "hex": "#e2ffe6"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ok-bg",
-          "v261-expression": "var(--nomni-mint)"
+          "ds-expression": "var(--rose-mint)"
         }
       }
     },
@@ -638,8 +638,8 @@
         "hex": "#8a5a12"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-warn-fg"
         }
       }
@@ -655,10 +655,10 @@
         "hex": "#fdf1d4"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-warn-bg",
-          "v261-expression": "color-mix(in oklab, var(--nomni-sun) 24%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-sun) 24%, white)"
         }
       }
     },
@@ -673,8 +673,8 @@
         "hex": "#b0264e"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-risk-fg"
         }
       }
@@ -690,10 +690,10 @@
         "hex": "#ffe8ed"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-risk-bg",
-          "v261-expression": "color-mix(in oklab, var(--nomni-rose) 14%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-rose) 14%, white)"
         }
       }
     },
@@ -708,8 +708,8 @@
         "hex": "#1c6a8f"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-info-fg"
         }
       }
@@ -725,10 +725,10 @@
         "hex": "#e5f6ff"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-info-bg",
-          "v261-expression": "color-mix(in oklab, var(--nomni-sky) 16%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-sky) 16%, white)"
         }
       }
     },
@@ -743,10 +743,10 @@
         "hex": "#657d71"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-neutral-fg",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 62%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 62%, white)"
         }
       }
     },
@@ -761,10 +761,10 @@
         "hex": "#e7ebe9"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-neutral-bg",
-          "v261-expression": "color-mix(in oklab, var(--nomni-forest) 9%, white)"
+          "ds-expression": "color-mix(in oklab, var(--rose-forest) 9%, white)"
         }
       }
     },
@@ -779,10 +779,10 @@
         "hex": "#0e3727"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ai-fg",
-          "v261-expression": "var(--nomni-forest)"
+          "ds-expression": "var(--rose-forest)"
         }
       }
     },
@@ -797,10 +797,10 @@
         "hex": "#a2e4b0"
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--status-ai-edge",
-          "v261-expression": "color-mix(in oklab, var(--spring) 52%, white)"
+          "ds-expression": "color-mix(in oklab, var(--spring) 52%, white)"
         }
       }
     },
@@ -816,8 +816,8 @@
         "alpha": 0.6
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-fg-soft"
         }
       }
@@ -834,8 +834,8 @@
         "alpha": 0.12
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-border"
         }
       }
@@ -852,8 +852,8 @@
         "alpha": 0.28
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-border-strong"
         }
       }
@@ -870,8 +870,8 @@
         "alpha": 0.04
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-hover"
         }
       }
@@ -888,8 +888,8 @@
         "alpha": 0.14
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--chrome-active"
         }
       }
@@ -906,8 +906,8 @@
         "alpha": 0.5
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--focus-ring-color"
         }
       }
@@ -924,8 +924,8 @@
         "alpha": 0.46
       },
       "$extensions": {
-        "ai.nomni": {
-          "source": "nomni-ds-2.6.1",
+        "rose": {
+          "source": "rose-ds-1.0.0",
           "css": "--scrim"
         }
       }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
-  "name": "Nomni (Design System v2.6.1 + Kit)",
-  "version": "2.6.1-kit.1",
+  "name": "ROSE (Design System v1.0.0 + Kit)",
+  "version": "1.0.0",
   "sets": {
     "base": {
       "sources": [
